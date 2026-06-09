@@ -1,0 +1,59 @@
+dist/
+wheels/
+*.egg-info
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+
+# VSCode
+.vscode/
+.history/
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Langfuse/ollama
+langfuse.db
+ollama.db
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.env
+.env.*
+
+# VSCode
+.vscode/
+.history/
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Langfuse/ollama
+langfuse.db
+ollama.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.log
+*.sqlite3
