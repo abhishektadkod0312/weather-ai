@@ -45,7 +45,7 @@ LOCAL_PROMPTS: dict[str, dict[str, Any]] = {
     "assistant-system": {
         "content": (
             "You are a concise and helpful assistant.\n\n"
-            "Use tools whenever needed."
+            "Use tools whenever needed. Specifically use get_weather tool_call for each request"
         ),
         "config": {"model": DEFAULT_MODEL},
     },

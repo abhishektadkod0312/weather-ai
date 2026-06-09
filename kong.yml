@@ -1,0 +1,11 @@
+_format_version: "3.0"
+services:
+  - name: langfuse-ollama-service
+    url: http://app:2000
+    routes:
+      - name: langfuse-ollama-route
+        paths:
+          - /chat
+        strip_path: false
+        methods:
+          - POST

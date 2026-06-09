@@ -1,0 +1,23 @@
+FROM kong:3.6
+
+USER root
+
+RUN apt-get update && apt-get install -y \
+    git \
+    gcc \
+    make \
+    luarocks \
+    liblua5.1-0-dev \
+    libluajit-5.1-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN git clone https://github.com/Ramtinboreili/kong-langfuse-tracing.git /tmp/kong-langfuse-tracing
+
+RUN cd /tmp/kong-langfuse-tracing && \
+    luarocks make rockspec/kong-plugin-ai-tracing-1.0.0-1.rockspec
+
+RUN rm -rf /tmp/kong-langfuse-tracing
+
+ENV KONG_PLUGINS=bundled,ai-tracing
+
+USER kong
